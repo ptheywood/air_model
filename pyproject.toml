@@ -1,0 +1,40 @@
+[project]
+name = "air_model"
+description = "A physical model that predicts the meltwater quantity and survival duration of artificial ice reservoirs (aka Icestupas)"
+version = "0.10.0" # Todo: v0.9 and v1.0-alpha/v1.0-beta tags exist, but breaking changes are likely since 2021-12-22. 2.0.0-alpha might be more appropriate (but also a bit weird without a v1.0.0 release. Or move to calver.
+requires-python= ">=3.10"
+dependencies = [
+    "chaospy",
+    "codetiming",
+    "coloredlogs",
+    "contextily",
+    "geopandas",
+    "lmfit",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pvlib",
+    "pytz",
+    "pyyaml",
+    "scikit-learn",
+    "scipy",
+    "seaborn",
+    "setuptools",
+    "shapely",
+    "timezonefinder",
+    "tqdm",
+    "uncertainpy", # latest release 2020
+    "xarray",
+]
+
+[project.urls]
+Repository = "https://github.com/gayashiva/air_model"
+
+[build-system]
+requires = [
+    "hatchling",
+]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

@@ -76,3 +76,15 @@ The full timelapses can be viewed here:
 <!-- --- -->
 
 <!-- <p><small>Project based on the <a target="_blank" href="https://drivendata.github.io/cookiecutter-data-science/">cookiecutter data science project template</a>. #cookiecutterdatascience</small></p> -->
+
+## Installation
+
+The `air_model` python package can be installed using `pip` from source.
+
+It is recommended to do this in a virtual environment.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -e .
+```
