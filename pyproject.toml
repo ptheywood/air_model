@@ -30,6 +30,7 @@ dependencies = [
 [dependency-groups]
 doc = [
     "sphinx",
+    "sphinx-autoapi",
 ]
 
 [project.urls]

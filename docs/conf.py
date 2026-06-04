@@ -26,7 +26,10 @@ import sys
 
 # Add any Sphinx extension module names here, as strings. They can be extensions
 # coming with Sphinx (named 'sphinx.ext.*') or your custom ones.
-extensions = []
+extensions = [
+    "autoapi.extension",
+    "sphinx.ext.napoleon",
+]
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']
@@ -242,3 +245,10 @@ texinfo_documents = [
 
 # How to display URL addresses: 'footnote', 'no', or 'inline'.
 # texinfo_show_urls = 'footnote'
+
+# autoapi configuration
+autoapi_dirs = ["../src"]
+autoapi_patterns = ["air_model/**/*.py"]
+autoapi_add_toctree_entry = False
+autoapi_keep_files = False
+add_module_names = True
