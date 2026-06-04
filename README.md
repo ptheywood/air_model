@@ -104,3 +104,15 @@ pip install -e . --group doc
 cd docs
 make html
 ```
+
+## Tests
+
+Tests are implemented using `pytest`, which is installed as part of the `dev` dependency group.
+
+```bash
+pip install -e . --group dev
+pytest
+```
+
+> [!WARNING]
+> Current test coverage is incomplete

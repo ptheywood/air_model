@@ -28,6 +28,9 @@ dependencies = [
 ]
 
 [dependency-groups]
+dev = [
+    "pytest >= 8.0"
+]
 doc = [
     "sphinx",
     "sphinx-autoapi",
