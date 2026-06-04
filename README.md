@@ -77,6 +77,12 @@ The full timelapses can be viewed here:
 
 <!-- <p><small>Project based on the <a target="_blank" href="https://drivendata.github.io/cookiecutter-data-science/">cookiecutter data science project template</a>. #cookiecutterdatascience</small></p> -->
 
+## Requirements
+
+- python >= 3.11
+- pip >= 25.1 (for `[dependency-groups]` support) or uv >= 0.4.27
+
+
 ## Installation
 
 The `air_model` python package can be installed using `pip` from source.
@@ -87,4 +93,14 @@ It is recommended to do this in a virtual environment.
 python -m venv .venv
 source .venv/bin/activate
 pip install -e .
+```
+
+## Documentation
+
+The sphinx-based documentation can be built by installing the package with the optional `docs` dependency group. This requires `pip` >= 25.1 and `make`.
+
+```bash
+pip install -e . --group doc
+cd docs
+make html
 ```

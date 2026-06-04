@@ -27,6 +27,11 @@ dependencies = [
     "xarray",
 ]
 
+[dependency-groups]
+doc = [
+    "sphinx",
+]
+
 [project.urls]
 Repository = "https://github.com/gayashiva/air_model"
 
